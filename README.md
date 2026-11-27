@@ -1,5 +1,7 @@
 # CountryDropdownPCF
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A searchable country picker for a **Single Line of Text** column on a Dynamics 365 / Power Apps model-driven form.
 Countries are read at runtime from a configurable Dataverse table through `context.webAPI`; the chosen country
 **name** is written to the bound text column and persisted by the **normal form Save**.
@@ -233,3 +235,9 @@ Open a record (hard-refresh with Ctrl+F5 after publishing), pick a country, Save
 - **Max rendered options:** `MAX_VISIBLE_OPTIONS` in `components/CountryDropdown.tsx`.
 - **Paging cap / retries:** `MAX_PAGES`, `MAX_RETRIES` in `services/CountryService.ts`.
 - **Bump version** in the manifest (`version="1.0.1"`) before re-importing so the platform picks up the new bundle.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Talha Manzoor.

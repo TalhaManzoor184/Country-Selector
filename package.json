@@ -2,6 +2,8 @@
   "name": "country-dropdown-pcf",
   "version": "1.0.0",
   "description": "Searchable country dropdown PCF control (virtual/React) for a Dataverse Single Line of Text column",
+  "license": "MIT",
+  "author": "Talha Manzoor",
   "private": true,
   "scripts": {
     "build": "pcf-scripts build",
